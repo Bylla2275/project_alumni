@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alumni Activity (Student)</title>
-    <link rel="stylesheet" href="{{ asset('shared.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/responsive.css') }}">
     <style>
         body {
             background: url('{{ asset('background.jpg') }}') no-repeat center center fixed;
